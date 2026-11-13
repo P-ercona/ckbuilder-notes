@@ -2,6 +2,7 @@
 
 CKB learning notes, exercises, and development logs.
 
+- [Week 4: Issuing and transferring an xUDT](weekly-reports/week-04.md)
 - [Week 3: Storing and replacing Cell data](weekly-reports/week-03.md)
 - [Week 2: Transfer and change](weekly-reports/week-02.md)
 - [Week 1: Cells and transaction capacity](weekly-reports/week-01.md)

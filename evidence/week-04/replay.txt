@@ -1,0 +1,12 @@
+$ node --check exercises/week-04/udt.mjs
+Exit code: 0
+
+$ node --check exercises/week-04/view-udt.mjs
+Exit code: 0
+
+$ node exercises/week-04/udt.mjs $offckbCli .local/week-04-replay
+Mint committed: 0x354ee93013f246e3fc289fd0e592ebd7d4b44c217077b57649cb122df559021c (1000 units)
+Preflight rejected 1001 output units: TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[0].Type, cause: ValidationFailure: see error code -52 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/1a1e4fef34f5982906f745b048fe7b1089647e82346074e0f32c2ece26cf6b1e.html#-52 })
+Transfer committed: 0xc514c4b60c23e03c8946699148f2848870811f4cf366544c9966c84e73584729 (250 + 750 = 1000 units)
+Original mint cell: unknown
+Exit code: 0
