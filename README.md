@@ -2,6 +2,7 @@
 
 CKB learning notes, exercises, and development logs.
 
+- [Week 5: Creating and moving a Spore](weekly-reports/week-05.md)
 - [Week 4: Issuing and transferring an xUDT](weekly-reports/week-04.md)
 - [Week 3: Storing and replacing Cell data](weekly-reports/week-03.md)
 - [Week 2: Transfer and change](weekly-reports/week-02.md)
@@ -11,7 +12,7 @@ CKB learning notes, exercises, and development logs.
 - [Devnet RPC results](evidence/week-01/devnet-rpc.json)
 - [Screenshot](evidence/week-01/devnet-rpc.png)
 
-So far, I've worked through the introductory material, completed the capacity calculation exercise, and started a local Devnet with working RPC queries. The first 100 CKB Devnet transfer is now confirmed, with its recipient, change, and fee checked. Week 3 verified a UTF-8 message stored on the local Devnet and replaced it in a second transaction.
+The exercises so far cover CKB capacity and transfers, Cell data storage, xUDT issuance, and Spore creation and ownership transfers on a local Devnet.
 
 The capacity exercise requires Node.js 20 or later. Run `node exercises/week-01/capacity.mjs` from the repository root. See the setup instructions above for installing, starting, and querying the Devnet.
 

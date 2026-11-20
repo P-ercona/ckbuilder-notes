@@ -1,0 +1,15 @@
+$ node --check exercises/week-05/spore.mjs
+Exit code: 0
+
+$ node --check exercises/week-05/view-spore.mjs
+Exit code: 0
+
+$ node exercises/week-05/spore.mjs $offckbCli $sporeTools .local/week-05-replay
+Spore ID 0xb49ffd905addc3a273be64ccccdf423e0926472c9315ce67868e79d55d8eca74
+Creation committed: 0x3da01e706ea45b093841af1cfd9643e791d53becbbab698e7195e0bbf3617efa
+Transfer committed: 0x20ee7cea28e5039f277baba65e535ca347465a9c80086f2cbd18eefc5a6c8e97
+Content readback: "CKBuilder week 5: café on-chain.\n" (34 bytes)
+Content SHA-256 320eae0f416bc89cd141bdb54226e8d873a59b56d37f219087d70254333ab29a
+Current owner lock hash 0x0abf028eb7f3927ac1ee9761fb650b60f16ea4c25e6a076db1cd94eff954b413
+Unchanged packed data; exactly 1 live Cell; original Cell unknown
+Exit code: 0
