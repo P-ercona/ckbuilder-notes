@@ -1,0 +1,21 @@
+$ node exercises/week-06/build.mjs $lockTools
+Built owner-lock.js (52974 bytes), esbuild 0.27.7
+Exit code: 0
+
+$ node --check exercises/week-06/owner-lock.mjs
+Exit code: 0
+
+$ node --check exercises/week-06/check-lock.mjs
+Exit code: 0
+
+$ node --check exercises/week-06/view-lock.mjs
+Exit code: 0
+
+$ node exercises/week-06/check-lock.mjs $offckbCli $lockTools .local/week-06-replay
+Funded 200 CKB under custom lock: 0xa8bac8a92ffde76ddd11c454c505da9de9a80bfbb51ffcc8f2154d22a5a5b6f2
+different owner input: TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[0].Lock, cause: ValidationFailure: see error code 42 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/ac4db0d0c028ba0d73dec9ee5e6a3c0c98fcdfca895402a3285d680e964dcb46.html#42 })
+damaged owner signature: TransactionFailedToVerify: Verification failed Script(TransactionScriptError { source: Inputs[1].Lock, cause: ValidationFailure: see error code -11 on page https://nervosnetwork.github.io/ckb-script-error-codes/by-type-hash/9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8.html#-11 })
+valid owner signature: accepted
+Authorized spend committed: 0x38df108bc7a85f52dd515b817a6fb139e013882c20722bb80d50ce9b5a3f8227
+Original Cell unknown; owner output live; contract 0x53cfdf3a4286061e993fec612e1edea3bbd9f612f5ab966b9088d60f159b1c66
+Exit code: 0

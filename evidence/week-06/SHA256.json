@@ -1,0 +1,13 @@
+{
+  "weekly-reports/week-06.md": "00d27074b19d905c1bbe70b4ef49bf9f6ce284807e59a2def84342f77f38e3f0",
+  "exercises/week-06/README.md": "2ad9cc53fbd7eaeee7bd95e4f77b23a6b5609990fe9d1b8be1d5755edff644be",
+  "exercises/week-06/owner-lock.mjs": "02a8091bc9dcb43bbc0e05d31deb11af572da2bec66358c96df77be713318deb",
+  "exercises/week-06/owner-lock.js": "5f148d7f4b24a00ea2cf0495147d29f061b19433ddd5e7bcabc31b8c1268846a",
+  "exercises/week-06/build.mjs": "f6ce4c3de34a7a83189730e94ecdcf6094a836a5c76a1cf489fa3673e3b636f0",
+  "exercises/week-06/check-lock.mjs": "1a28deb6752e8d8bf84cac61d0293f64da28a931108417438733610dd5848e72",
+  "exercises/week-06/view-lock.mjs": "b764ce93f2122323e22970351d9f296498f493f4d839bdbcd4bbf0d6f0da4cb8",
+  "evidence/week-06/lock-rpc.json": "474a679b177cf91015dc3c1334c8afa202252bc552937dd5d08b2ec69bf8c3e3",
+  "evidence/week-06/run.txt": "7c86268a1be1410f23e7973ae8039f09e8220c42c4ed4e0f996a25d5c7c3f706",
+  "evidence/week-06/replay.txt": "ef5f7b4924771b5378d8f9abbe35faabe6ce5098f563cf4bffe847477e9f1a1d",
+  "evidence/week-06/lock-live.jpg": "b838addfb4eff99899a3bca4dbbcd9671fb2dd3ad0b98b44a19c484706993b40"
+}
