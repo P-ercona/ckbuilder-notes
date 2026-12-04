@@ -1,0 +1,292 @@
+{
+  "recorded_at": "2026-12-04T12:15:25.015Z",
+  "hash": "0xc13a132a083052ce5c45d69129d579729087eed69586e8eebba6252d4511925c",
+  "tx_status": {
+    "block_hash": "0x3050a9406e66df1abef327a901330e63ef40e77665ff8284aef31b8a1794420f",
+    "block_number": "0x2c9",
+    "reason": null,
+    "status": "committed",
+    "tx_index": "0x1"
+  },
+  "amount_shannons": "10000000000",
+  "fee_shannons": "464",
+  "sender_balance_delta": "10000000464",
+  "recipient_lock": {
+    "args": "0x9d1edebedf8f026c0d597c4c5cd3f45dec1f7557",
+    "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+    "hash_type": "type"
+  },
+  "recipient_status": "live",
+  "input_capacities": [
+    {
+      "out_point": {
+        "index": "0x0",
+        "tx_hash": "0x38df108bc7a85f52dd515b817a6fb139e013882c20722bb80d50ce9b5a3f8227"
+      },
+      "capacity": "20000000000"
+    }
+  ],
+  "rejected_signatures": 1,
+  "approved_signatures": 1,
+  "broadcasts": 1,
+  "cancellation_code": -32003,
+  "insufficient_capacity": {
+    "at": "2026-12-04T12:09:23.683Z",
+    "state": "insufficient_funds",
+    "message": "Insufficient CKB for this transfer and its fee.",
+    "error": "Insufficient CKB, need 99958053575.00058278 extra CKB",
+    "missing": "9995805357500058278"
+  },
+  "reconnect_checked": true,
+  "resume_checked": true,
+  "rpc_calls": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "get_blockchain_info",
+        "params": []
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "alerts": [],
+          "chain": "ckb_dev",
+          "difficulty": "0x100",
+          "epoch": "0x3e80302000000",
+          "is_initial_block_download": false,
+          "median_time": "0x1a240f98b87"
+        },
+        "id": 1
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "method": "get_block_hash",
+        "params": [
+          "0x0"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": "0xb15fa8a50781f3a8bf84759682e2ce4027b7ae5361df45e8b68855ee413104be",
+        "id": 2
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "method": "get_transaction",
+        "params": [
+          "0xc13a132a083052ce5c45d69129d579729087eed69586e8eebba6252d4511925c"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "cycles": "0x18d047",
+          "fee": null,
+          "min_replace_fee": null,
+          "time_added_to_pool": null,
+          "transaction": {
+            "cell_deps": [
+              {
+                "dep_type": "dep_group",
+                "out_point": {
+                  "index": "0x0",
+                  "tx_hash": "0x4d804f1495612631da202fe9902fa9899118554b08138cfe5dfb50e1ede76293"
+                }
+              }
+            ],
+            "hash": "0xc13a132a083052ce5c45d69129d579729087eed69586e8eebba6252d4511925c",
+            "header_deps": [],
+            "inputs": [
+              {
+                "previous_output": {
+                  "index": "0x0",
+                  "tx_hash": "0x38df108bc7a85f52dd515b817a6fb139e013882c20722bb80d50ce9b5a3f8227"
+                },
+                "since": "0x0"
+              }
+            ],
+            "outputs": [
+              {
+                "capacity": "0x2540be400",
+                "lock": {
+                  "args": "0x9d1edebedf8f026c0d597c4c5cd3f45dec1f7557",
+                  "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+                  "hash_type": "type"
+                },
+                "type": null
+              },
+              {
+                "capacity": "0x2540be230",
+                "lock": {
+                  "args": "0x8e42b1999f265a0078503c4acec4d5e134534297",
+                  "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+                  "hash_type": "type"
+                },
+                "type": null
+              }
+            ],
+            "outputs_data": [
+              "0x",
+              "0x"
+            ],
+            "version": "0x0",
+            "witnesses": [
+              "0x550000001000000055000000550000004100000025c916a9a266d95d1f4081488c43982b078b290006ed19f3c3b7211b7275356c401d4330775aa609b9675ec3f4808a71339fc67e457fab8cd5dc90455084ef7d00"
+            ]
+          },
+          "tx_status": {
+            "block_hash": "0x3050a9406e66df1abef327a901330e63ef40e77665ff8284aef31b8a1794420f",
+            "block_number": "0x2c9",
+            "reason": null,
+            "status": "committed",
+            "tx_index": "0x1"
+          }
+        },
+        "id": 3
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "method": "get_live_cell",
+        "params": [
+          {
+            "tx_hash": "0xc13a132a083052ce5c45d69129d579729087eed69586e8eebba6252d4511925c",
+            "index": "0x0"
+          },
+          true
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "block_hash": "0x3050a9406e66df1abef327a901330e63ef40e77665ff8284aef31b8a1794420f",
+          "cell": {
+            "data": {
+              "content": "0x",
+              "hash": "0x0000000000000000000000000000000000000000000000000000000000000000"
+            },
+            "output": {
+              "capacity": "0x2540be400",
+              "lock": {
+                "args": "0x9d1edebedf8f026c0d597c4c5cd3f45dec1f7557",
+                "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+                "hash_type": "type"
+              },
+              "type": null
+            }
+          },
+          "status": "live"
+        },
+        "id": 4
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "method": "get_transaction",
+        "params": [
+          "0x38df108bc7a85f52dd515b817a6fb139e013882c20722bb80d50ce9b5a3f8227"
+        ]
+      },
+      "response": {
+        "jsonrpc": "2.0",
+        "result": {
+          "cycles": "0x2f208fc",
+          "fee": null,
+          "min_replace_fee": null,
+          "time_added_to_pool": null,
+          "transaction": {
+            "cell_deps": [
+              {
+                "dep_type": "code",
+                "out_point": {
+                  "index": "0xf",
+                  "tx_hash": "0x1bb87da347a776a927ab6593e1e10304ca195f8e24279f039008d5e3115b1bf7"
+                }
+              },
+              {
+                "dep_type": "code",
+                "out_point": {
+                  "index": "0x0",
+                  "tx_hash": "0xa8bac8a92ffde76ddd11c454c505da9de9a80bfbb51ffcc8f2154d22a5a5b6f2"
+                }
+              },
+              {
+                "dep_type": "dep_group",
+                "out_point": {
+                  "index": "0x0",
+                  "tx_hash": "0x4d804f1495612631da202fe9902fa9899118554b08138cfe5dfb50e1ede76293"
+                }
+              }
+            ],
+            "hash": "0x38df108bc7a85f52dd515b817a6fb139e013882c20722bb80d50ce9b5a3f8227",
+            "header_deps": [],
+            "inputs": [
+              {
+                "previous_output": {
+                  "index": "0x1",
+                  "tx_hash": "0xa8bac8a92ffde76ddd11c454c505da9de9a80bfbb51ffcc8f2154d22a5a5b6f2"
+                },
+                "since": "0x0"
+              },
+              {
+                "previous_output": {
+                  "index": "0x2",
+                  "tx_hash": "0xa8bac8a92ffde76ddd11c454c505da9de9a80bfbb51ffcc8f2154d22a5a5b6f2"
+                },
+                "since": "0x0"
+              }
+            ],
+            "outputs": [
+              {
+                "capacity": "0x4a817c800",
+                "lock": {
+                  "args": "0x8e42b1999f265a0078503c4acec4d5e134534297",
+                  "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+                  "hash_type": "type"
+                },
+                "type": null
+              },
+              {
+                "capacity": "0xee6fca8136d5a",
+                "lock": {
+                  "args": "0x8e42b1999f265a0078503c4acec4d5e134534297",
+                  "code_hash": "0x9bd7e06f3ecf4be0f2fcd2188b23f1b9fcc88e5d4b65a8637b17723bbda3cce8",
+                  "hash_type": "type"
+                },
+                "type": null
+              }
+            ],
+            "outputs_data": [
+              "0x",
+              "0x"
+            ],
+            "version": "0x0",
+            "witnesses": [
+              "0x",
+              "0x5500000010000000550000005500000041000000b34a7e5654b07fb89fe44530ba6edf19aa5783d69f0817c18adc5e237db3d724147c61d1bf1600df7bb020fe4f762b4cafc5ec8339a0d12a8e07bc776c70f1d201"
+            ]
+          },
+          "tx_status": {
+            "block_hash": "0xe37f5ccdf8ad2ed3959562a85842a5b45e1ff6cdd3bb5c17f47840c5ce37ea78",
+            "block_number": "0x243",
+            "reason": null,
+            "status": "committed",
+            "tx_index": "0x1"
+          }
+        },
+        "id": 5
+      }
+    }
+  ]
+}

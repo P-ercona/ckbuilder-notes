@@ -1,0 +1,15 @@
+{
+  "weekly-reports/week-07.md": "28b63561cf8e01f3eb2faf9afb58f4720aaad39ddfc8bf2f1b10b1357204a414",
+  "exercises/week-07/README.md": "d41f01145db52579ebb2e4106927301d6a6b163647ad4298e6a6939a9bbc6444",
+  "exercises/week-07/index.html": "03256bc6f385ca5b695003e98ed36cd6e8e0e50f5d2ec5d5f65568d81a4b6ed6",
+  "exercises/week-07/app.mjs": "32a7cd39ee00f168db58e80ae84d8186b83579db3b6ebd6e62cb728a511faa17",
+  "exercises/week-07/server.mjs": "4b1b8ae6a321d2cf7922fb20e126c71ca8624b66f786beca1b620561db91424f",
+  "exercises/week-07/verify.mjs": "dc14ebf255c2a40575893f69774156d70b40aa7dd598d0fcab138757086ec69f",
+  "evidence/week-07/wallet-flow.json": "4c11c41a4baea6d6712127d3ec089b228e1da5593216d2fa7fa137fc32dc109d",
+  "evidence/week-07/verification.json": "607486de7311584484e24575edb3ce2b878d7af9e7af09a9526d8ec62d8f9c33",
+  "evidence/week-07/checks.txt": "6ed1bba4f306774a8d5bd2be41246a8996125ae26774b63a6e16e605c967f0c1",
+  "evidence/week-07/cancelled.jpg": "59bc11c6e3aff67a81f97f2e0c754a976583f4bb071e30f918e6e84d1dc13bb1",
+  "evidence/week-07/insufficient.jpg": "9efa451c64a2ab887dbf25d6d3c6fcc8b48b29050b47d05c87c1b6718ebdbaef",
+  "evidence/week-07/committed.jpg": "e99f36a7cd2a7060f4cefb78a440a7ac293d31692c2fa4f3297b6b354e828db2",
+  "evidence/week-07/resumed.jpg": "dada7940b1446f7c4daf6c0e5c9c94f15999aea25be2915970198bda32686209"
+}

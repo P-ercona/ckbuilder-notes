@@ -2,6 +2,7 @@
 
 CKB learning notes, exercises, and development logs.
 
+- [Week 7: Connecting a wallet and handling a transfer](weekly-reports/week-07.md)
 - [Week 6: A simple owner lock](weekly-reports/week-06.md)
 - [Week 5: Creating and moving a Spore](weekly-reports/week-05.md)
 - [Week 4: Issuing and transferring an xUDT](weekly-reports/week-04.md)
@@ -13,7 +14,7 @@ CKB learning notes, exercises, and development logs.
 - [Devnet RPC results](evidence/week-01/devnet-rpc.json)
 - [Screenshot](evidence/week-01/devnet-rpc.png)
 
-The exercises so far cover CKB transfers and Cell data, xUDT and Spore, and a custom JavaScript lock on a local Devnet.
+The exercises so far cover CKB transfers and Cell data, xUDT and Spore, a custom JavaScript lock, and a browser transfer flow with a local JSON-RPC wallet.
 
 The capacity exercise requires Node.js 20 or later. Run `node exercises/week-01/capacity.mjs` from the repository root. See the setup instructions above for installing, starting, and querying the Devnet.
 

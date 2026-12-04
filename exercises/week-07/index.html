@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Week 7 · CCC Devnet transfer</title>
+<style>
+body{font:16px/1.45 Inter,system-ui;max-width:940px;margin:24px auto;padding:0 24px;color:#172b39;background:#f8fafb}h1,h2,p{margin:0 0 10px}section{background:white;border:1px solid #cbd5dd;border-radius:8px;padding:16px;margin:14px 0}h2{font-size:20px}button,input{font:inherit;padding:9px 12px;border:1px solid #93a9b7;border-radius:5px}button{cursor:pointer;background:#e7f1f5;color:#173f51}button:disabled{opacity:.5;cursor:default}code{overflow-wrap:anywhere;font-size:13px}label{display:block;margin:10px 0 4px}input{width:240px}#notice{font-weight:600}dialog{border:1px solid #93a9b7;border-radius:8px;max-width:460px;padding:24px}dialog::backdrop{background:#132a3a55}li{margin:5px 0}small{color:#526775}
+</style>
+<h1>CCC Devnet transfer</h1><p>Local Devnet wallet · JSON-RPC signer</p>
+<section><button id="connect">Connect wallet</button> <button id="disconnect" disabled>Disconnect</button>
+<p id="account">Disconnected</p><p id="balance"></p></section>
+<section><h2>Transfer CKB</h2><p>Recipient <code id="recipient"></code></p>
+<label for="amount">Amount in CKB</label><input id="amount" value="100" inputmode="decimal">
+<button id="transfer" disabled>Review transfer</button><p id="notice" role="status">Connect the Devnet wallet to begin.</p><code id="hash"></code></section>
+<section><h2>Activity</h2><ol id="activity"></ol></section>
+<dialog id="approval"><h2>Local Devnet wallet</h2><p id="approval-text"></p><button id="reject">Cancel</button> <button id="approve">Approve</button></dialog>
+<script type="module" src="/app.js"></script>
+</html>

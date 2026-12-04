@@ -1,0 +1,17 @@
+$ node --check exercises/week-07/server.mjs
+Exit code: 0
+
+$ node --check exercises/week-07/app.mjs
+Exit code: 0
+
+$ node --check exercises/week-07/verify.mjs
+Exit code: 0
+
+$ node exercises/week-07/verify.mjs $walletTools evidence/week-07
+Connected, disconnected and reconnected the local JSON-RPC wallet.
+Signing cancelled with code -32003; no broadcast before the later approval.
+CCC rejected the over-balance amount before signing.
+Exactly one approved signature and one broadcast: 0xc13a132a083052ce5c45d69129d579729087eed69586e8eebba6252d4511925c
+Committed 100 CKB; fee 464 shannons; recipient output live.
+Reload recovered the same transaction hash.
+Exit code: 0
