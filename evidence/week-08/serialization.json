@@ -1,0 +1,97 @@
+{
+  "recorded_at": "2026-12-11T12:07:24.657Z",
+  "node": "v24.22.1",
+  "ccc": "1.24.0",
+  "round_trips": [
+    {
+      "args": "0x",
+      "args_bytes": 0,
+      "total_bytes": 53,
+      "offsets": [
+        16,
+        48,
+        49
+      ],
+      "encoded": "0x3500000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110100000000"
+    },
+    {
+      "args": "0x00",
+      "args_bytes": 1,
+      "total_bytes": 54,
+      "offsets": [
+        16,
+        48,
+        49
+      ],
+      "encoded": "0x360000001000000030000000310000001111111111111111111111111111111111111111111111111111111111111111010100000000"
+    },
+    {
+      "args": "0x636166c3a9",
+      "args_bytes": 5,
+      "total_bytes": 58,
+      "offsets": [
+        16,
+        48,
+        49
+      ],
+      "encoded": "0x3a00000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110105000000636166c3a9"
+    },
+    {
+      "args": "0xabababababababababababababababababababababababababababababababab",
+      "args_bytes": 32,
+      "total_bytes": 85,
+      "offsets": [
+        16,
+        48,
+        49
+      ],
+      "encoded": "0x5500000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110120000000abababababababababababababababababababababababababababababababab"
+    }
+  ],
+  "rejected": [
+    {
+      "name": "truncated payload",
+      "encoded": "0x5500000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110120000000ababababababababababababababababababababababababababababababab",
+      "error": "table: invalid buffer size, expected 85, but got 84"
+    },
+    {
+      "name": "wrong total size",
+      "encoded": "0x5600000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110120000000abababababababababababababababababababababababababababababababab",
+      "error": "table: invalid buffer size, expected 86, but got 85"
+    },
+    {
+      "name": "descending field offsets",
+      "encoded": "0x55000000100000000f0000003100000011111111111111111111111111111111111111111111111111111111111111110120000000abababababababababababababababababababababababababababababababab",
+      "error": "table: invalid offset order, offset[1] (15) is less than offset[0] (16)"
+    },
+    {
+      "name": "incorrect args length",
+      "encoded": "0x5500000010000000300000003100000011111111111111111111111111111111111111111111111111111111111111110121000000abababababababababababababababababababababababababababababababab",
+      "error": "table.args - byteVec: invalid buffer size, expected 33, but got 36"
+    },
+    {
+      "name": "unknown hash type",
+      "encoded": "0x550000001000000030000000310000001111111111111111111111111111111111111111111111111111111111111111ff20000000abababababababababababababababababababababababababababababababab",
+      "error": "Invalid hash type undefined"
+    }
+  ],
+  "witness_options": {
+    "absent": "0x10000000100000001000000010000000",
+    "empty": "0x1400000010000000140000001400000000000000"
+  },
+  "cell_input_bytes": 44,
+  "type_id_vectors": [
+    {
+      "input": "0x0000000000000000222222222222222222222222222222222222222222222222222222222222222203000000",
+      "output_index": 0,
+      "preimage": "0x00000000000000002222222222222222222222222222222222222222222222222222222222222222030000000000000000000000",
+      "id": "0x26c60d369a15d2e2677bad4c0823f57941b155df333f44505e54aa7df0f54f40"
+    },
+    {
+      "input": "0x0000000000000000222222222222222222222222222222222222222222222222222222222222222203000000",
+      "output_index": 7,
+      "preimage": "0x00000000000000002222222222222222222222222222222222222222222222222222222222222222030000000700000000000000",
+      "id": "0x6430c55479a611c74e06a79a597aa8cacb090b766a9f951b64715f26cc5470da"
+    }
+  ]
+}

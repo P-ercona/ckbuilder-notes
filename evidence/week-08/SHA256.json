@@ -1,0 +1,14 @@
+{
+  "weekly-reports/week-08.md": "2b2428a0d957f6f5e742692304dee2b374a8f06ac9db63986b2a3b148b83e45d",
+  "exercises/week-08/README.md": "d53fa963e23c7c34008ae85d5b542c39b0ef32b8227dfedb684daebb859f1b4a",
+  "exercises/week-08/serialization.mjs": "3bcdd20ea37c2e15ab41bdc46a99cf076f0ce0499af84932f9ef24f89d54cae2",
+  "exercises/week-08/type-id.mjs": "6f32a7903b33d7ac05c7a84e218ee5fa507834614d0a0e97d1a045b4379dee85",
+  "exercises/week-08/view-results.mjs": "b4de8e2dc44cb2cd05d6e63dc37606902791bcf29340eb5b8d383d0cd5d795ed",
+  "exercises/week-06/check-lock.mjs": "67c3b12ec916c1e8f0b9a6efc2a045752d430642c13e03b32b6db141aa074a6e",
+  "evidence/week-08/serialization.json": "ca0f22587315ab77f117513c2ab087bca23f00899d0e820acb0eb5093951a34a",
+  "evidence/week-08/type-id-rpc.json": "0f02145d740bce04e42c4e0468f8912afb09af3acfc8494a71ffd372576fca0c",
+  "evidence/week-08/lock-regression/lock-rpc.json": "51f736c90c4d4f763e59b5d3a60d91caf9f4cc51db27d14f6612b53463e9af03",
+  "evidence/week-08/lock-regression/replay-rpc.json": "aed79988137fc67a22b64bcc3c5e15efa55123d4601519b0f961ca7b341c7fe5",
+  "evidence/week-08/checks.txt": "cffdb74abb9e9d74a12b23fab7599a466a6366bb7d65cf1826a6d303c6dc1130",
+  "evidence/week-08/results.jpg": "b96db7fd48e98e551db9b105332c71b007d97f0c63302b6f395becd7d704408d"
+}

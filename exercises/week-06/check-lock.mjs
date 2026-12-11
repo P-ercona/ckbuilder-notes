@@ -168,8 +168,12 @@ const previous = await rpc('get_live_cell', [protectedPoint, false]);
 assert.ok(['unknown', 'dead'].includes(previous.status));
 const outputPoint = { tx_hash: checkpoint.spend.hash, index: '0x0' };
 const live = await rpc('get_live_cell', [outputPoint, true]);
-assert.equal(live.status, 'live');
-assert.deepEqual(live.cell.output.lock, JsonRpcTransformers.scriptFrom(ownerLock));
+assert.ok(['live', 'unknown', 'dead'].includes(live.status));
+// Later exercises can spend the recipient output. The committed transaction
+// still provides its lock and capacity when it is no longer live.
+const recipientOutput = live.cell?.output ?? spent.transaction.outputs[0];
+assert.deepEqual(recipientOutput.lock, JsonRpcTransformers.scriptFrom(ownerLock));
+assert.equal(BigInt(recipientOutput.capacity), 200_00000000n);
 const codeCellStatus = await rpc('get_live_cell', [{ tx_hash: checkpoint.funding.hash, index: '0x0' }, false]);
 assert.equal(codeCellStatus.status, 'live');
 const result = {
