@@ -1,0 +1,27 @@
+Week 9 offline checks
+Started: 2026-12-18T12:08:13.601239+00:00
+The tools directory contains @ckb-ccc/core 1.24.0. The history clone supplies the pinned Week 8 Git blob.
+
+Command: node --check exercises/week-09/record.mjs
+
+
+Exit code: 0
+
+Command: node --check exercises/week-09/check-design.mjs
+
+
+Exit code: 0
+
+Command: node --check exercises/week-09/view-design.mjs
+
+
+Exit code: 0
+
+Command: node exercises/week-09/check-design.mjs <tools-directory> evidence/week-09 <history-clone>
+24 offline design cases passed (8 positive, 16 expected rejections).
+Pinned report SHA-256 2b2428a0d957f6f5e742692304dee2b374a8f06ac9db63986b2a3b148b83e45d, 2299 bytes.
+First record: 201 data bytes, 262 CKB minimum.
+Revision fixture: 237 data bytes, 298 CKB minimum.
+Revision fixtures use synthetic OutPoints. No transaction was built or submitted.
+
+Exit code: 0

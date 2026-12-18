@@ -1,0 +1,152 @@
+{
+  "recorded_at": "2026-12-18T12:08:14.026Z",
+  "execution": "offline design checks",
+  "node": "v24.22.1",
+  "ccc": "1.24.0",
+  "fixture": {
+    "path": "weekly-reports/week-08.md",
+    "commit": "fa2d38d9c1d60d0d78e8be6e35ce4c845495c3a0",
+    "source": "https://github.com/P-ercona/ckbuilder-notes/blob/fa2d38d9c1d60d0d78e8be6e35ce4c845495c3a0/weekly-reports/week-08.md",
+    "sha256": "2b2428a0d957f6f5e742692304dee2b374a8f06ac9db63986b2a3b148b83e45d",
+    "bytes": 2299
+  },
+  "cases": [
+    {
+      "name": "Pinned report matches the committed Git bytes",
+      "result": "passed"
+    },
+    {
+      "name": "First record encodes and decodes identically",
+      "result": "passed"
+    },
+    {
+      "name": "Revision 2 round trip preserves its predecessor",
+      "result": "passed"
+    },
+    {
+      "name": "Valid revision advances the same repository path",
+      "result": "passed"
+    },
+    {
+      "name": "Byte change causes a digest mismatch",
+      "result": "passed"
+    },
+    {
+      "name": "LF to CRLF conversion changes the file digest",
+      "result": "passed"
+    },
+    {
+      "name": "Empty file is a valid SHA-256 input",
+      "result": "passed"
+    },
+    {
+      "name": "Same bytes produce identical encoded records",
+      "result": "passed"
+    },
+    {
+      "name": "Unknown schema version",
+      "result": "rejected as expected",
+      "message": "Unsupported record schema\n\n2 !== 1\n"
+    },
+    {
+      "name": "Revision zero",
+      "result": "rejected as expected",
+      "message": "Revision must fit uint32 and start at 1"
+    },
+    {
+      "name": "Revision overflow",
+      "result": "rejected as expected",
+      "message": "Revision must fit uint32 and start at 1"
+    },
+    {
+      "name": "Missing predecessor for revision 2",
+      "result": "rejected as expected",
+      "message": "Only revision 1 omits a predecessor\n\ntrue !== false\n"
+    },
+    {
+      "name": "Predecessor attached to revision 1",
+      "result": "rejected as expected",
+      "message": "Only revision 1 omits a predecessor\n\nfalse !== true\n"
+    },
+    {
+      "name": "Digest has the wrong length",
+      "result": "rejected as expected",
+      "message": "SHA-256 must contain 32 bytes"
+    },
+    {
+      "name": "File length overflow",
+      "result": "rejected as expected",
+      "message": "File length must fit uint64"
+    },
+    {
+      "name": "Mutable branch URL",
+      "result": "rejected as expected",
+      "message": "Source must pin a GitHub file to a commit"
+    },
+    {
+      "name": "Traversal segment in URL",
+      "result": "rejected as expected",
+      "message": "Source URL must be canonical\n+ actual - expected\n\n+ 'https://github.com/P-ercona/ckbuilder-notes/blob/fa2d38d9c1d60d0d78e8be6e35ce4c845495c3a0/weekly-reports/other.md'\n- 'https://github.com/P-ercona/ckbuilder-notes/blob/fa2d38d9c1d60d0d78e8be6e35ce4c845495c3a0/weekly-reports/week-08.md/../other.md'\n"
+    },
+    {
+      "name": "Skipped revision",
+      "result": "rejected as expected",
+      "message": "Revision must increase by one\n\n3 !== 2\n"
+    },
+    {
+      "name": "Wrong predecessor OutPoint",
+      "result": "rejected as expected",
+      "message": "Predecessor OutPoint does not match\n+ actual - expected\n\n  {\n+   index: 0,\n-   index: 1,\n    txHash: '0xabababababababababababababababababababababababababababababababab'\n  }\n"
+    },
+    {
+      "name": "Revision for a different file",
+      "result": "rejected as expected",
+      "message": "Revision belongs to a different file\n+ actual - expected\n\n+ 'https://github.com/P-ercona/ckbuilder-notes/blob/weekly-reports/other.md'\n- 'https://github.com/P-ercona/ckbuilder-notes/blob/weekly-reports/week-08.md'\n"
+    },
+    {
+      "name": "Truncated Molecule record",
+      "result": "rejected as expected",
+      "message": "table: invalid buffer size, expected 201, but got 200"
+    },
+    {
+      "name": "Wrong application magic",
+      "result": "rejected as expected",
+      "message": "Unrecognized record magic\n+ actual - expected\n\n+ '0x424b4250'\n- '0x434b4250'\n      ^\n"
+    },
+    {
+      "name": "Unsupported schema in encoded bytes",
+      "result": "rejected as expected",
+      "message": "Unsupported record schema\n\n2 !== 1\n"
+    },
+    {
+      "name": "Invalid UTF-8 source bytes",
+      "result": "rejected as expected",
+      "message": "The encoded data was not valid for encoding utf-8"
+    }
+  ],
+  "counts": {
+    "total": 24,
+    "passed": 8,
+    "rejected": 16
+  },
+  "first_record": {
+    "schemaVersion": 1,
+    "revision": 1,
+    "fileSha256": "0x2b2428a0d957f6f5e742692304dee2b374a8f06ac9db63986b2a3b148b83e45d",
+    "fileBytes": "2299",
+    "source": "https://github.com/P-ercona/ckbuilder-notes/blob/fa2d38d9c1d60d0d78e8be6e35ce4c845495c3a0/weekly-reports/week-08.md",
+    "encoded": "0xc90000002000000024000000260000002a0000004a0000005200000052000000434b42500100010000002b2428a0d957f6f5e742692304dee2b374a8f06ac9db63986b2a3b148b83e45dfb080000000000007300000068747470733a2f2f6769746875622e636f6d2f502d6572636f6e612f636b6275696c6465722d6e6f7465732f626c6f622f666132643338643963316436306430643738653862653665333563653463383435343935633361302f7765656b6c792d7265706f7274732f7765656b2d30382e6d64",
+    "data_bytes": 201,
+    "minimum_ckb": "262"
+  },
+  "revision_fixture": {
+    "synthetic": true,
+    "previous": {
+      "txHash": "0xabababababababababababababababababababababababababababababababab",
+      "index": 0
+    },
+    "encoded": "0xed0000002000000024000000260000002a0000004a0000005200000076000000434b42500100020000004478ab9172e2653d40b08f02447a4bfed5d8cf228555fe60bb645dc9b17c66161409000000000000abababababababababababababababababababababababababababababababab000000007300000068747470733a2f2f6769746875622e636f6d2f502d6572636f6e612f636b6275696c6465722d6e6f7465732f626c6f622f636463646364636463646364636463646364636463646364636463646364636463646364636463642f7765656b6c792d7265706f7274732f7765656b2d30382e6d64",
+    "data_bytes": 237,
+    "minimum_ckb": "298"
+  }
+}

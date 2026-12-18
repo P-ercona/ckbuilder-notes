@@ -1,0 +1,72 @@
+[
+  {
+    "label": "fiber",
+    "repository": "nervosnetwork/fiber",
+    "path": "README.md",
+    "commit": "c693541dfc177cd3a9bbdbac9fbd294c9482d56a",
+    "url": "https://github.com/nervosnetwork/fiber/blob/c693541dfc177cd3a9bbdbac9fbd294c9482d56a/README.md",
+    "blob_sha": "e28fbadff389c1b00a250d0f598eb90448e4e9af",
+    "sha256": "94a33fcb437720629af327e0143bdde267e466e573acf4d2d4f969a4e08ea1fe",
+    "retrieved_at": "2026-12-18T12:04:35.312763+00:00"
+  },
+  {
+    "label": "perun",
+    "repository": "perun-network/perun-ckb-backend",
+    "path": "README.md",
+    "commit": "5cba9c413a4cc8ede9fb8eda8347d7bebf2d73a1",
+    "url": "https://github.com/perun-network/perun-ckb-backend/blob/5cba9c413a4cc8ede9fb8eda8347d7bebf2d73a1/README.md",
+    "blob_sha": "899de5354261322db7b72796c9eb37996640f5e1",
+    "sha256": "3b0eb0c128862c0900cc32799897152ac4e5d813f6f894e97e97d70a12ba7dac",
+    "retrieved_at": "2026-12-18T12:04:39.083462+00:00"
+  },
+  {
+    "label": "perun-contract",
+    "repository": "perun-network/perun-ckb-contract",
+    "path": "README.md",
+    "commit": "079597bbb89d891409da6675bc8ede2e8249e77d",
+    "url": "https://github.com/perun-network/perun-ckb-contract/blob/079597bbb89d891409da6675bc8ede2e8249e77d/README.md",
+    "blob_sha": "d52a873d423d1607fecf75b8c8b24f865c9ad878",
+    "sha256": "f6e0a14e61902fde44b73755c564f548bff06dba0c70bac732825c58d47fae72",
+    "retrieved_at": "2026-12-18T12:04:36.867734+00:00"
+  },
+  {
+    "label": "dao",
+    "repository": "nervosnetwork/rfcs",
+    "path": "rfcs/0023-dao-deposit-withdraw/0023-dao-deposit-withdraw.md",
+    "commit": "37d0c2537bfb7bc9285b1715632c7ffbd785dfa9",
+    "url": "https://github.com/nervosnetwork/rfcs/blob/37d0c2537bfb7bc9285b1715632c7ffbd785dfa9/rfcs/0023-dao-deposit-withdraw/0023-dao-deposit-withdraw.md",
+    "blob_sha": "828384df50a1a0a6c2bd35799e54db703100a31d",
+    "sha256": "e2de3d7ff4d875921d988a684715df1ccf225c33ec6ee51723b899a41a6249db",
+    "retrieved_at": "2026-12-18T12:04:39.445502+00:00"
+  },
+  {
+    "label": "rgbpp",
+    "repository": "utxostack/RGBPlusPlus-design",
+    "path": "docs/light-paper-en.md",
+    "commit": "e0a5f3969b76d2e1fcb9e99a8da0282f38b3a172",
+    "url": "https://github.com/utxostack/RGBPlusPlus-design/blob/e0a5f3969b76d2e1fcb9e99a8da0282f38b3a172/docs/light-paper-en.md",
+    "blob_sha": "1d47ba4438544afed261110dea53b2d389e1ac1a",
+    "sha256": "dc431eb5170d362baad884deec2a525d0b5b6ab6781f709c371787bc1f4fedaa",
+    "retrieved_at": "2026-12-18T12:04:40.415331+00:00"
+  },
+  {
+    "label": "ickb",
+    "repository": "ickb/whitepaper",
+    "path": "README.md",
+    "commit": "ec73a5f8fd9bef8c4d62e8015c72948841e45201",
+    "url": "https://github.com/ickb/whitepaper/blob/ec73a5f8fd9bef8c4d62e8015c72948841e45201/README.md",
+    "blob_sha": "9d2183e0c726947525346ca876cf14eaeca78014",
+    "sha256": "f836bef2e171f5513fe00cb88745024f01d0d12185c05309e23e57f577f6284f",
+    "retrieved_at": "2026-12-18T12:04:43.156491+00:00"
+  },
+  {
+    "label": "ssri",
+    "repository": "ckb-devrel/ssri-server",
+    "path": "README.md",
+    "commit": "7cfcace6979d773f376919f57fd6441a591dedfb",
+    "url": "https://github.com/ckb-devrel/ssri-server/blob/7cfcace6979d773f376919f57fd6441a591dedfb/README.md",
+    "blob_sha": "51c2524dcd15c73e972763b83d820c71d9437ecd",
+    "sha256": "a3fe69323a7dd607b992cda3d6dacc1326e977b3fb3a94e38da753b0d08715c9",
+    "retrieved_at": "2026-12-18T12:04:43.315675+00:00"
+  }
+]

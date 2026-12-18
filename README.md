@@ -2,6 +2,7 @@
 
 CKB learning notes, exercises, and development logs.
 
+- [Week 9: Protocols and the file record design](weekly-reports/week-09.md)
 - [Week 8: Molecule bytes and Type ID](weekly-reports/week-08.md)
 - [Week 7: Connecting a wallet and handling a transfer](weekly-reports/week-07.md)
 - [Week 6: A simple owner lock](weekly-reports/week-06.md)
@@ -15,7 +16,7 @@ CKB learning notes, exercises, and development logs.
 - [Devnet RPC results](evidence/week-01/devnet-rpc.json)
 - [Screenshot](evidence/week-01/devnet-rpc.png)
 
-Recent work includes a CCC wallet flow, Molecule serialization checks, and Type ID creation and updates on a local Devnet.
+Recent work includes Type ID updates on a local Devnet, protocol reading notes, and offline checks for a file record format.
 
 The capacity exercise requires Node.js 20 or later. Run `node exercises/week-01/capacity.mjs` from the repository root. See the setup instructions above for installing, starting, and querying the Devnet.
 

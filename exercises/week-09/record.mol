@@ -1,0 +1,20 @@
+array Byte4 [byte; 4];
+array Byte32 [byte; 32];
+array Uint16 [byte; 2];
+array Uint32 [byte; 4];
+array Uint64 [byte; 8];
+vector Bytes <byte>;
+struct OutPoint {
+    tx_hash: Byte32,
+    index: Uint32,
+}
+option OutPointOpt (OutPoint);
+table FileRecord {
+    magic: Byte4,
+    schema_version: Uint16,
+    revision: Uint32,
+    file_sha256: Byte32,
+    file_bytes: Uint64,
+    previous: OutPointOpt,
+    source: Bytes,
+}
